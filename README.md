@@ -18,7 +18,7 @@ My interest in security and privacy recently led me to start learning Rust 🦀.
 ## Privacy & Security
 > Supporter of privacy-focused technologies and open ecosystems.
 
-Brave • Tuta • Briar • Rocky Linux • Bitwarden • Twingate • Zed
+Brave • Tuta • Briar • Rocky Linux • Bitwarden • Twingate • Zed • Notesnook • RustDesk
 
 ## Dev Tools
 
